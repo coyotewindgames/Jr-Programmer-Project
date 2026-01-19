@@ -97,3 +97,17 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# User/editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package manager lock
+/Packages/packages-lock.json
+
+# IDE caches
+.idea/
+*.DotSettings.user
+
